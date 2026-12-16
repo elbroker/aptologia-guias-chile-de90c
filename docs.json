@@ -1,7 +1,7 @@
 {
  "$schema": "https://docs.page/schema.json",
- "name": "Guías de datos de vivienda: Chile (424 estudios de Aptología)",
- "description": "424 estudios abiertos de vivienda en Chile (Aptología, CC BY 4.0)",
+ "name": "Guías de datos de vivienda: Argentina (824 estudios de Aptología)",
+ "description": "824 estudios abiertos de vivienda en Argentina (Aptología, CC BY 4.0)",
  "social": {
   "github": "elbroker/aptologia-guias-chile-de90c"
  },
